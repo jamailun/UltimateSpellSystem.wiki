@@ -1,0 +1,11 @@
+# Ultimate Spell System
+
+A custom DSL, emphasizing customization and large integration.
+
+Main topics of the wiki :
+
+- How to use the plugin on your server,
+- Syntax for the spells,
+- How to ingrate with the API.
+ 
+
