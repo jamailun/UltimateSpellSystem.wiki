@@ -26,7 +26,7 @@ Here's a list of statements. Keywords in squared-brackets `[]` are optional. Exp
     - `VAR` the **Variable** to respectively increment or decrement by one. Must hold a **Number** !
     > Example: `increment %i;`
 
-## Control-flow
+### Control-flow
 
 - `stop [<RETURN_CODE>]` : Stop the current spell. No other statement will be executed. Must be the last statement of the current block.
     - `RETURN_CODE` : a **Number*, equal to `0` by default. If any other number, the spell will be considered as **failed**.
@@ -124,5 +124,39 @@ Here's a list of statements. Keywords in squared-brackets `[]` are optional. Exp
     - `TARGET` : of type **Entity**, recipient of the item. Can be a list.
     - `PROPERTIES` optional properties set. Check the `summon` statement for more links.
 
+## Expressions
 
+An expression is a **typed** element of the spell code. It will be evaluated at runtime (same as Statement) but the type is set at "pre-compile"-time.
 
+### Pseudo-Expression
+
+- Array : `[[<a>, <b>, ...]]` : a homogenous collection of elements.
+  - Note: A **Vector** is a runtime-evaluated kind of list, made of 3 numbers.
+- Properties-set : `{{ <key_1>: <value_1>, <key_2>: <value_2>, ... }}` : a map of elements.
+- Location : `@(<world_name>, <x>, <y>, <z> [, <yaw>, <pitch>])` : a location in a world.
+
+Check the [full list of types](/documentation/types_variables.md) for more informations.
+
+### Expressions
+
+- Variable : must have been defined before, prefixed by a `%`. The only variable set before the code executes is `%caster`.
+
+- `all <SCOPE> within <DISTANCE> around <SOURCE> [including]` : Get all entities (of a specific scope) around something.
+    - `SCOPE` a [scope](/documentation/scopes.md) to filter entities with. Can be an **EntityType** or a **Custom** identifier.
+      If it's the latter, see the [ScopeProvider](/src/main/java/fr/jamailun/ultimatespellsystem/bukkit/providers/ScopeProvider.java).
+    - `DISTANCE` is a **Number**.
+    - `SOURCE` is either an **Entity** or a **Location**.
+    - If the keyword `including` at the end, the source will also be included in the list (**if** the source is an Entity).
+    - _RETURNS_ a **Collection** of **Entity**.
+    > Example: `define %monsters = all monsters within %distance around %caster;`
+    > Example: `define %everyone = all entities within 30 around %caster including;`
+
+- `position of <SOURCE>` : return the location of an entity.
+    - `SOURCE` the **Entity** to get the **Location** of. Accepts collections.
+    - RETURNS a **Location**. If the SOURCE is a collection, returns a collection of Locations.
+    > Example: `define %saved_position = position of %caster;`
+ 
+- `sizeof <COLLECTION>` : return the size of a collection.
+    - `COLLECTION` : a **Collection**. If a single element is provided, will return 1.
+    - RETURNS the size of the collection.
+    > Example: `define %milk_potential = size of all COW within 3.14 around %caster;`
