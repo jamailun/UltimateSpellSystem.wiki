@@ -1,6 +1,8 @@
 # What is an expression ?
 
+An **expression** is a **typed** operation that computes arguments and returns something.
 
+As with [types](https://github.com/jamailun/UltimateSpellSystem/wiki/DSL-:-statements), the content is evaluated at runtime.
 
 # Expressions list
 
@@ -9,6 +11,18 @@ There are a few statements, but they are powerful enough.
 ## Pseudo-types
 
 Check the [types](https://github.com/jamailun/UltimateSpellSystem/wiki/DSL-:-types) list to include a typed expression.
+
+### Examples
+
+- Array : `[[<a>, <b>, ...]]` : a homogenous collection of elements.
+- Properties : `{{ <key_1>: <value_1>, <key_2>: <value_2>, ... }}` : a map of elements.
+- Location : `@(<world_name>, <x>, <y>, <z> [, <yaw>, <pitch>])` : a location in a world.
+
+## Functions
+
+You can call a function using the syntax: `<function_name>([args...])`. If way return something.
+
+You'll learn more about function in its dedicated page.
 
 ## Operational expressions
 
