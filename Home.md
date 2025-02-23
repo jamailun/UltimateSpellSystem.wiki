@@ -1,4 +1,4 @@
-# Ultimate Spell System
+![Ultimate Spell System](https://grosfichiers.patte-de-coin.fr/jamailun/uss_banner.png)
 
 A custom DSL, emphasizing customization and large integration.
 
