@@ -1,8 +1,6 @@
-# Introduction
-
 This plugin has been made with _extensibility_ in mind. You'll find a large panel of customizable elements.
 
-## How-to: add the dependency
+# How-to: add the dependency
 
 Using maven, add the following dependency (inside the `<depencendies>` tag in your `pom.xml`) :
 
@@ -18,7 +16,7 @@ Check the latest version [here](https://github.com/jamailun/UltimateSpellSystem/
 
 Don't forgot to add a dependency in your `plugin.yml`, so that the dependency will be loaded **before** your plugin.
 
-## Java entry-point
+# Java entry-point
 
 Then, inside your code, you can use the `UltimateSpellSystem` entry-point.
 
@@ -37,11 +35,11 @@ public class ExamplePlugin extends JavaPlugin {
 
 Please, not that using USS in the `onLoad()` phase way throw NPE. Wait for the `onEnable()`.
 
-## Listen to events
+# How-to: Listen to events
 
 To listen to an event, simply proceed with a class `Listener` & `@EventHandler`.
 
-### Events list
+## Events list
 
 Here's a list of events you can listen to :
 
