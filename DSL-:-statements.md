@@ -26,6 +26,13 @@ Only applies to the current scope.
 define %var = 12;
 ```
 
+> [!NOTE]  
+> Since [df438d5](https://github.com/jamailun/UltimateSpellSystem/commit/df438d5c278ec6e360b66cf2e4d7a5760b0e23b1), the `define` keyword may be omitted.
+> Meaning you can now directly do :
+> ```bash
+> %var = 12;
+> ```
+
 ### ➡️ `increment` and `decrement`
 
 Increment or decrement a **numeric** variable.
