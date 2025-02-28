@@ -8,7 +8,7 @@ You can create "blocks" by placing multiple statements between curcly braces (`{
 
 Keywords in squared-brackets `[]` are optional. Expressions (i.e. arguments) are between _chevrons_ (`<>`).
 
-## Variable-related statements
+## 🔖 Variable-related statements
 
 ### ➡️ `define`
 
@@ -49,7 +49,7 @@ increment %i; # i = 13
 decrement %i; # i = 12;
 ```
 
-## Control-flow statements
+## 🔖 Control-flow statements
 
 ### ➡️ `stop`
 
@@ -147,7 +147,7 @@ foreach(%monster : %monsters) { # You'll see later how to create / obtain collec
 }
 ```
 
-## "Tasks" statements
+## 🔖 "Tasks" statements
 
 Sometimes, you want to either do something after a while, or repeat it for a duration.
 
@@ -181,7 +181,7 @@ repeat %count times every 0.5 minutes: {...} # run every 30 seconds
 repeat after 3s 12 times every 1m: {...} # run 12 times every minute, after an initial delay of 3s.
 ```
 
-### Minecraft statements
+## 🔖 Minecraft statements
 
 Now that we can control variables and control the flow of the spell exection, let's act on the world !
 
