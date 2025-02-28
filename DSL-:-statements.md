@@ -10,7 +10,7 @@ Keywords in squared-brackets `[]` are optional. Expressions (i.e. arguments) are
 
 ## 🔖 Variable-related statements
 
-### ➡️ `define`
+### ➡️ `define` a variable
 
 Define a new variable, or redefine an existing one.
 Only applies to the current scope.
@@ -51,7 +51,7 @@ decrement %i; # i = 12;
 
 ## 🔖 Control-flow statements
 
-### ➡️ `stop`
+### ➡️ `stop` the execution
 
 Stop the current execution. Must be the last statement of a scope.
 
@@ -254,7 +254,7 @@ Summon an entity.
 **Example:**
 Check the documentation or [this example](/examples/summon_friendly_zombie.uss).
 
-### ➡️ `teleport`
+### ➡️ `teleport` an entity
 
 Teleport an Entity to a position.
 
