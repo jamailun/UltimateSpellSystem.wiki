@@ -113,3 +113,68 @@ public class CustomSummonPropertiesExtension extends SummonPropertiesProvider {
     }
 }
 ```
+
+# Register a custom callback type
+
+To create a new callback, you'll need to define two things:
+1. A DSL definition,
+2. A listen to trigger this definition.
+
+Here's an example taken from the "projectile hit" callback.
+
+The goal is to be able to do a callback like: `callback %entity landed at %loc: {}`.
+- The `landed` keyword will be the reserved keyword for our specific callback.
+- The `at %loc` is the argument. Here, we want it to be able to store the hit location of the projectile.
+
+## 1) DSL registration
+
+The goal is to allow for a new `callback` type.
+
+```java
+import fr.jamailun.ultimatespellsystem.api.entities.CallbackAction;
+import fr.jamailun.ultimatespellsystem.dsl.nodes.type.TypePrimitive;
+import fr.jamailun.ultimatespellsystem.dsl.objects.CallbackEvent;
+import fr.jamailun.ultimatespellsystem.dsl.tokenization.TokenType;
+import org.bukkit.Location;
+
+public class RegistrationDemo {
+    public static void registerProjectileLand() {
+        // Create a new callback action.
+        CallbackAction<ProjectileHitEvent, Location> definition = new CallbackAction<>(
+                // Defines the expected keyword, expected argument keyword and argument type.
+                // Here, the callback type will be "landed".
+                // The argument will be identified with the "AT %var" element.
+                // The argument will be the location.
+                CallbackEvent.of("landed", TokenType.AT, TypePrimitive.LOCATION),
+                // The listened event
+                ProjectileHitEvent.class,
+                // The argument content to use. Generally, we extract the value from the event.
+                e -> e.getEntity().getLocation()
+        );
+        // And call the register
+        CallbackEventProvider.instance().registerCallback(definition);
+    }
+}
+```
+
+## 2) Event listening
+
+Here's an example to detect when a projectile lands.
+
+```java
+import org.bukkit.event.Listener;
+import fr.jamailun.ultimatespellsystem.api.UltimateSpellSystem;
+import fr.jamailun.ultimatespellsystem.api.entities.SummonAttributes;
+
+public class ProjectileLandCallbacks implements Listener {
+    @EventHandler
+    void onEvent(@NotNull ProjectileHitEvent event) {
+        // The projectile will be the return value of the ProjectileHitEvent#getentity() method.
+        SummonAttributes summon = UltimateSpellSystem.getSummonsManager().find(event.getEntity().getUniqueId());
+        if (summon != null) {
+            // If no callback exist, it won't do anything.
+            summon.applyCallback(event);
+        }
+    }
+}
+```
