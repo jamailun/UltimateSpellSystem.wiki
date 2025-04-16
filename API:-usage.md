@@ -2,7 +2,7 @@ This plugin has been made with _extensibility_ in mind. You'll find a large pane
 
 # How-to: add the dependency
 
-Using maven, add the following dependency (inside the `<depencendies>` tag in your `pom.xml`) :
+Using maven, add the following dependency (inside the `<dependencies>` tag in your `pom.xml`) :
 
 ```xml
 <dependency>
