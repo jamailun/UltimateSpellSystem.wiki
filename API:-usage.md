@@ -2,14 +2,25 @@ This plugin has been made with _extensibility_ in mind. You'll find a large pane
 
 # How-to: add the dependency
 
-Using maven, add the following dependency (inside the `<dependencies>` tag in your `pom.xml`) :
+Using maven, add the following dependency and repository in your `pom.xml` :
 
 ```xml
-<dependency>
-    <groupId>fr.jamailun.paper</groupId>
-    <artifactId>ultimate-spell-system-api</artifactId>
-    <version>2.2.0</version>
-</dependency> 
+<repositories>
+    <!-- Your other repositories... -->
+    <repository>
+        <id>jitpack.io</id>
+        <url>https://jitpack.io</url>
+    </repository>
+</repositories>
+
+<dependencies>
+    <!-- Your other dependencies ... -->
+    <dependency>
+        <groupId>com.github.jamailun.UltimateSpellSystem</groupId>
+        <artifactId>ultimate-spell-system-api</artifactId>
+        <version>2.2.0</version>
+    </dependency> 
+</dependencies>
 ```
 
 Check the latest version [here](https://github.com/jamailun/UltimateSpellSystem/packages/2413339).
