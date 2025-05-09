@@ -276,10 +276,10 @@ Summon an entity.
     - _Note: If nothing is provided, will spawn on the caster._
 - `VAR` is the optional **Variable** to store the newly created entity.
 - `DURATION` is the **duration** of the summon, after which it will be [removed](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Entity.html#remove()).
-- `PROPERTIES` a **property set** defining all attributes for the summon. Check the [summon attributes documentation](/documentation/attributes/summon_attributes.md) for more information. 
+- `PROPERTIES` a **property set** defining all attributes for the summon. Check the [summon attributes documentation](https://github.com/jamailun/UltimateSpellSystem/blob/master/documentation/attributes/summon_attributes.md) for more information. 
 
 **Example:**
-Check the documentation or [this example](/examples/summon_friendly_zombie.uss).
+Check the documentation or [this example](https://github.com/jamailun/UltimateSpellSystem/blob/master/examples/spells/summon_friendly_zombie.uss).
 
 ### ➡️ `teleport` an entity
 
@@ -306,7 +306,7 @@ Play an effect to a position.
 **Syntax:** `play <ACTION> AT <POS> WITH: <ATTRIBUTES>`
 - `ACTION`: Can be either `particle`, `sound` or `block`.
 - `POS`: a **Location** (or **Entity**) to play the effect at. Can be a list.
-- `ATTRIBUTES` : A **property set** to specify more data. Check the [play documentation](/documentation/attributes/play_attributes.md) for more informations.
+- `ATTRIBUTES` : A **property set** to specify more data. Check the [play documentation](https://github.com/jamailun/UltimateSpellSystem/blob/master/documentation/attributes/play_attributes.md) for more informations.
 
 **Example:**
 ```bash
