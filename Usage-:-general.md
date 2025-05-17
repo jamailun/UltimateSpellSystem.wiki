@@ -21,6 +21,7 @@ All commands are under the `/uss` shortcut. Here's a list of sub-commands :
 - `/uss bind <spell_id> [condition] [trigger]` : Bind a spell to your selected item in hand. It will modify its NBT to allow other players to cast it. Check the following section for more informations.
 - `/uss unbind [spell_id]` : Unbind the spell in the item currently in hand. If no argument, remove all spells.
 - `/uss bind-check` : Test if an item is bound to a spell.
+- `/uss status` : Check version and integration status of USS.
 
 ## Bind command
 
