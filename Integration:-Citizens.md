@@ -10,7 +10,9 @@ The first point is trivial, so let's fous here on the second one.
 
 ## Usage
 
-If you have an NPC, and you want it to cast a spell. First, select it (`/npc sel`). Then, you run the following command:
+If you have an NPC, and you want it to cast a spell. First, select it (`/npc sel`).
+
+## Command
 
 ```
 /spellcaster add <spell_id> [cooldown] [condition]
@@ -28,12 +30,22 @@ If you have an NPC, and you want it to cast a spell. First, select it (`/npc sel
 
 ### How does it work ?
 
-Once the cooldown is over, the NPC will periodically try to check if its condition is valid (i.e. returns `true`). When it's the case, the corresponding spell will be cast, and the cooldown will be applied.
+- Once the cooldown is over, the NPC will periodically try to check if its condition is valid (i.e. returns `true`). When it's the case, the corresponding spell will be cast, and the cooldown will be applied.
 
-A spellcaster may have an unlimited amount of spells to cast.
+- A spellcaster may have an unlimited amount of spells to cast.
 
-All spell cooldowns are distincts.
+- All spell cooldowns are distincts.
 
+- You can add quotes around the condition, to make it more readable.
 
+## Examples
 
+1. Cast a fire-ball when a player is around
+```
+/spellcaster add fireball 30s "sizeof(all players within 6 around %caster) > 0"
+```
 
+1. Cast a heal when HP are below 12
+```
+/spellcaster add big_heal 2m "get_health(%caster)<=12"
+```
