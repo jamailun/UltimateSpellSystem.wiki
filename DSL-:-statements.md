@@ -175,6 +175,8 @@ Run an action periodically for a duration, with an optional initial delay.
 - `PERIOD` is a **Duration**.
 - `ST` is a **Statement** to execute <COUNT> times.
 
+**Alternative:**  `repeat [after <DELAY>] every <PERIOD> for <DURATION>: <ST>` : with `DURATION` the total **duration**.
+
 **Example:**
 ```bash
 repeat %count times every 0.5 minutes: {...} # run every 30 seconds
