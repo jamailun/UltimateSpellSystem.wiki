@@ -147,6 +147,15 @@ foreach(%monster : %monsters) { # You'll see later how to create / obtain collec
 }
 ```
 
+### ➡️ `break` and `continue`
+
+Classic control-flow elements.
+
+- The `break` keyword will stop the loop.
+- The `continue` keyword will stop the current loop-iteration.
+
+Both work for all loop statements (`for`, `while`, `foreack`, `repeat`). 
+
 ## 🔖 "Tasks" statements
 
 Sometimes, you want to either do something after a while, or repeat it for a duration.
@@ -315,6 +324,7 @@ Play an effect to a position.
 play particle at %caster with: {{ type: FLAME, count: 12, speed: 0.2 }};
 play sound at %caster with: {{ type: BLOCK_BEACON_ACTIVATE, volume: 0.6, pitch: 1.1 }};
 play block at %caster with: {{ type: GRASS_BLOCK, duration: 0.6 minutes }};
+play animation at %caster with: {{ id: "explode.items", duration: 3s, count: 3, types: [[ "stone", "redstone" ]] }};
 ```
 
 ### ➡️ `give` an item
