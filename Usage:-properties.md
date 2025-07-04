@@ -30,6 +30,12 @@ All summoned entities share some attributes.
 |         `feet`         | [Item](#item) |                        Set the item in the `FEET` armor slot.                        | *None*  |
 |         `hand`         | [Item](#item) |                        Set the item in the `HAND` armor slot.                        | *None*  |
 |       `off_hand`       | [Item](#item) |                      Set the item in the `OFF_HAND` armor slot.                      | *None*  |
+|                        |               |                                                                                      |         |
+|     `aggro_scope`      |   `String `   | Scope. Type of entities that can be aggro-ed. If not specified, no custom aggro will be applied_                   | *None* |
+|     `aggro_range`      | Number |                      Range of aggro lookup.                      |  `7`  |
+|  `can_aggro_caster`   | Boolean |    If `true`, caster can be attacked.    |  `false`  |
+|  `can_aggro_summons`  | Boolean | If true, caster's other summons can be attacked. |  `false`  |
+|  `can_aggro_allies`   | Boolean | If true, caster's allies can be attacked. Check the allies documentation for more information. |  `false`  |
 
 ## Specific entities-attributes
 
