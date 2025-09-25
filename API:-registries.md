@@ -52,7 +52,8 @@ public class RandBoundFunction extends RunnableJavaFunction {
 
     // And here, how's to register it
     public static void registerElement() {
-        JavaFunctionProvider.instance().register(new RandBoundFunction(), "rand_in_bounds");
+        // Specialized implementation of #register
+        JavaFunctionProvider.instance().registerFunction(new RandBoundFunction());
     }
 }
 ```
