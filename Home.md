@@ -7,5 +7,8 @@ Main topics of the wiki :
 - How to use the plugin on your server,
 - Syntax for the spells,
 - How to ingrate with the API.
+
+> [!TIP]
+> Check the [this page](https://github.com/jamailun/UltimateSpellSystem/wiki/API:-usage) to get started :)
  
 
