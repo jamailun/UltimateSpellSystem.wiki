@@ -18,7 +18,7 @@ Using maven, add the following dependency and repository in your `pom.xml` :
     <dependency>
         <groupId>com.github.jamailun.UltimateSpellSystem</groupId>
         <artifactId>ultimate-spell-system-api</artifactId>
-        <version>2.2.0</version>
+        <version>2.5.1</version>
     </dependency> 
 </dependencies>
 ```
