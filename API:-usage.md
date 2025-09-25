@@ -44,7 +44,16 @@ public class ExamplePlugin extends JavaPlugin {
 }
 ````
 
-Please, not that using USS in the `onLoad()` phase way throw NPE. Wait for the `onEnable()`.
+> [!WARNING]
+> Using USS in the `onLoad()` phase may throw NPE. Wait for the `onEnable()`.
+
+# How-to : write a spell
+
+After the first startup, you'll find the folder `/plugins/UltimateSpellsSystem/spells`. You can drop any file in it (`.uss` extension is optional). Every file will be loaded at startup, or you can do `/uss reload` to reload spells from the file-system.
+
+For the syntax, you can learn more [here](https://github.com/jamailun/UltimateSpellSystem/wiki/DSL-:-statements).
+
+If you need examples to get started, check [the examples folder](https://github.com/jamailun/UltimateSpellSystem/tree/master/examples) on git.
 
 # How-to: Listen to events
 
@@ -59,3 +68,7 @@ Here's a list of events you can listen to :
 - `EntitySummonedEvent` : called when a `Spell` summons a `SpellEntity`.
 - `ItemBoundEvent` : called when a `Spell` is bound to an `ItemStack`.
 - `ItemBoundEvent` : called when a `Spell` is unbound from an `ItemStack`.
+
+# How-to : register a custom element
+
+Check the [registries wiki page](https://github.com/jamailun/UltimateSpellSystem/wiki/API:-registries).
