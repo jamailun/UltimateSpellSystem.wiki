@@ -9,6 +9,6 @@ Main topics of the wiki :
 - How to ingrate with the API.
 
 > [!TIP]
-> Check the [this page](https://github.com/jamailun/UltimateSpellSystem/wiki/API:-usage) to get started :)
+> Check the [this page](https://github.com/jamailun/UltimateSpellSystem/wiki/Usage-:-general) to get started :)
  
 
