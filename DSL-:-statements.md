@@ -184,6 +184,7 @@ Run an action periodically for a duration, with an optional initial delay.
 - `PERIOD` is a **Duration**.
 - `ST` is a **Statement** to execute <COUNT> times.
 
+#### Alternative
 **Alternative:**  `repeat [after <DELAY>] every <PERIOD> for <DURATION>: <ST>` : with `DURATION` the total **duration**.
 
 **Example:**
